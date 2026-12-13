@@ -1,0 +1,50 @@
+public static void main(String[] args) {
+    Student s1 = new Student("Daniyar", "S001", "Data Science");
+    Student s2 = new Student("Amir", "S002", "Data Science");
+    Student s3 = new Student("Aibek", "S003", "Data Science");
+    Student s4 = new Student("Alibek", "S004", "Data Science");
+    Student s5 = new Student("Aibolat", "S005", "Data Science");
+    
+    System.out.println("Start");
+    System.out.println(s1);
+    System.out.println(s2);
+    System.out.println(s3);
+    System.out.println(s4);
+    System.out.println(s5);
+
+    s1.updateGPA(3.65);
+    s1.addCredits(6);
+
+    s2.updateGPA(3.90);
+    s2.addCredits(3);
+
+    s3.updateGPA(3.75);
+    s3.addCredits(4);
+
+    s4.updateGPA(3.80);
+    s4.addCredits(5);
+
+    s5.updateGPA(3.95);
+    s5.addCredits(4);
+
+    System.out.println("\nAfter updates:");
+    System.out.println(s1);
+    System.out.println(s2);
+    System.out.println(s3);
+    System.out.println(s4);
+    System.out.println(s5);
+    System.out.println("s1 honors: " + s1.isHonors());
+    System.out.println("s2 honors: " + s2.isHonors());
+    System.out.println("s3 honors: " + s3.isHonors());
+    System.out.println("s4 honors: " + s4.isHonors());
+    System.out.println("s5 honors: " + s5.isHonors());
+
+    Course course = new Course("Calculus 1", "Miss Diana", 5);
+    course.addStudent(s1, 0);
+    course.addStudent(s2, 1);
+    course.addStudent(s3, 2);
+    course.addStudent(s4, 3);
+    course.addStudent(s5, 4);
+
+    System.out.println("Average GPA: " + course.courseAverageGPA());
+}
