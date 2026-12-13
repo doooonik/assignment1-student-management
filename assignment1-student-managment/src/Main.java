@@ -1,6 +1,5 @@
 public class Main {
     
-    // 1. Highest GPA student
 public static Student getTopStudent(Student[] arr) {
     Student best = null;
 
@@ -15,7 +14,6 @@ public static Student getTopStudent(Student[] arr) {
     return best;
 }
 
-// 2. Number of honors students
 public static int countHonors(Student[] arr) {
     int count = 0;
 
@@ -28,7 +26,6 @@ public static int countHonors(Student[] arr) {
     return count;
 }
 
-// 3. Total credits earned
 public static int totalCredits(Student[] arr) {
     int sum = 0;
 
