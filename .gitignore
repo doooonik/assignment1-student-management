@@ -1,0 +1,18 @@
+# Скомпилированные файлы Java
+*.class
+
+# Папка для сборки, если будете использовать javac -d out
+out/
+bin/
+
+# Настройки IDE
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
